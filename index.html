@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="مرجع شخصي لدراسة Web Security وCybersecurity" />
+  <title>CyberStudy — مرجعي الشخصي</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">CS</div>
+        <div><h1>CyberStudy</h1><p>مرجعي الشخصي</p></div>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="إغلاق القائمة">×</button>
+      <nav class="side-nav">
+        <button class="nav-item active" data-view="dashboard">⌂ <span>الرئيسية</span></button>
+        <button class="nav-item" data-view="topics">▦ <span>كل المواضيع</span></button>
+        <button class="nav-item" data-view="quick">⚡ <span>معلومة سريعة</span></button>
+        <button class="nav-item" data-view="glossary">Aa <span>المصطلحات</span></button>
+        <button class="nav-item" data-view="favorites">★ <span>المفضلة</span></button>
+        <button class="nav-item" data-view="review">✓ <span>المراجعة والتقدم</span></button>
+      </nav>
+      <div class="category-title">التصنيفات</div>
+      <div id="categoryNav" class="category-nav"></div>
+      <div class="legal-box">
+        <b>مختبرات قانونية فقط</b>
+        <span>طبّق الأمثلة على أنظمة تملكها أو لديك إذن صريح لاختبارها.</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+        <div class="global-search-wrap">
+          <span class="search-icon">⌕</span>
+          <input id="globalSearch" type="search" placeholder="ابحث عن ثغرة، أداة، مصطلح أو اختصار..." autocomplete="off" />
+          <kbd>Ctrl K</kbd>
+          <div id="searchResults" class="search-results hidden"></div>
+        </div>
+        <button id="randomBtn" class="icon-btn" title="معلومة عشوائية">⚡</button>
+        <button id="backupBtn" class="icon-btn" title="نسخة احتياطية">⇩</button>
+      </header>
+
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="quickModal">
+    <div class="modal">
+      <button class="modal-close" data-close-modal>×</button>
+      <div id="quickModalContent"></div>
+    </div>
+  </div>
+
+  <input type="file" id="importInput" accept="application/json" hidden />
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
